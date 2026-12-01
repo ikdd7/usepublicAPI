@@ -162197,5 +162197,31 @@
     "amount": "최대 150만원",
     "show": true,
     "special": true
+  },
+  "bj-WLF00006461": {
+    "category": "일자리",
+    "tags": [
+      "청년",
+      "자영업·창업"
+    ],
+    "support_type": "서비스",
+    "summary": "청년 창업 지원 사업",
+    "target": "청년",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00006200": {
+    "category": "복지",
+    "tags": [
+      "저소득",
+      "장애인"
+    ],
+    "support_type": "서비스",
+    "summary": "장애인 건강 증진 활동 지원",
+    "target": "저소득, 장애인",
+    "amount": "",
+    "show": true,
+    "special": true
   }
 }
