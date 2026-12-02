@@ -162223,5 +162223,39 @@
     "amount": "",
     "show": true,
     "special": true
+  },
+  "g24-536000000618": {
+    "category": "건강",
+    "tags": [
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "55세 이상 저소득층 대상포진 예방접종비 일부 지원",
+    "target": "밀양시 55세 이상 기초생활수급자 또는 차상위계층",
+    "amount": "최대 5만 원",
+    "show": true,
+    "special": true
+  },
+  "g24-308000000268": {
+    "category": "건강",
+    "tags": [
+      "임신·출산"
+    ],
+    "support_type": "현금",
+    "summary": "임산부, 배우자, 산후조리원 종사자 백일해 예방접종 지원",
+    "target": "임신 27~36주 강북구민, 배우자, 산후조리원 종사자",
+    "amount": "무료 지원",
+    "show": true,
+    "special": true
+  },
+  "g24-536000000617": {
+    "category": "건강",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "4~6세 아동 수두 추가 예방접종 무료 지원",
+    "target": "밀양시 4~6세 아동",
+    "amount": "무료 지원",
+    "show": true,
+    "special": false
   }
 }
