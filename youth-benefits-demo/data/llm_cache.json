@@ -162257,5 +162257,74 @@
     "amount": "무료 지원",
     "show": true,
     "special": false
+  },
+  "g24-554000000209": {
+    "category": "육아",
+    "tags": [
+      "임신·출산"
+    ],
+    "support_type": "현금",
+    "summary": "광주시 산후조리비 지원",
+    "target": "2027년 1월 1일 이후 출산한 광주시 가정",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "g24-554000000208": {
+    "category": "육아",
+    "tags": [
+      "임신·출산"
+    ],
+    "support_type": "현금",
+    "summary": "광주시 임신축하금 지원",
+    "target": "광주시에 주민등록이 되어 있고 실제 거주하는 임산부",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "g24-558000000310": {
+    "category": "복지",
+    "tags": [
+      "제대군인"
+    ],
+    "support_type": "현금",
+    "summary": "계룡시 제대군인 정착지원금 지원",
+    "target": "5년 이상 현역 복무 후 전역하여 계룡시에 정착·전입하는 제대군인",
+    "amount": "",
+    "show": true,
+    "special": true
+  },
+  "bj-WLF00006820": {
+    "category": "복지",
+    "tags": [
+      "저소득",
+      "장애인"
+    ],
+    "support_type": "서비스",
+    "summary": "재활용품 수집 취약계층 안전 지원",
+    "target": "폐지 등 재활용품 수집 취약계층",
+    "amount": "",
+    "show": true,
+    "special": true
+  },
+  "g24-558000000308": {
+    "category": "복지",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "계룡시 미혼남녀 결혼지원금 지원",
+    "target": "혼인신고일 기준 18~49세, 3년 이상 계룡시 거주 부부",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "g24-558000000309": {
+    "category": "육아",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "계룡시 다자녀가정 입학지원금 지원",
+    "target": "계룡시 거주 다자녀 가정의 둘째 이상 자녀",
+    "amount": "",
+    "show": true,
+    "special": false
   }
 }
