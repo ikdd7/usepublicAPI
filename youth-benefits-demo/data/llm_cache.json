@@ -162326,5 +162326,17 @@
     "amount": "",
     "show": true,
     "special": false
+  },
+  "bj-WLF00006822": {
+    "category": "복지",
+    "tags": [
+      "장애인"
+    ],
+    "support_type": "현금",
+    "summary": "중증장애인 자산형성 지원",
+    "target": "중증장애인",
+    "amount": "",
+    "show": true,
+    "special": true
   }
 }
