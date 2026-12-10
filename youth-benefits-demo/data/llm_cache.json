@@ -162351,5 +162351,25 @@
     "amount": "최대 40만원",
     "show": true,
     "special": false
+  },
+  "bj-WLF00005487": {
+    "category": "육아",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "3-5세 영유아 차액보육료 지원",
+    "target": "민간·가정 어린이집 재원 3-5세 영유아",
+    "amount": "무상보육",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00003633": {
+    "category": "문화",
+    "tags": [],
+    "support_type": "서비스",
+    "summary": "영유아·아동·청소년 문화체험 지원",
+    "target": "소년소녀가정 및 시설아동 등",
+    "amount": "문화체험 기회 제공",
+    "show": true,
+    "special": false
   }
 }
