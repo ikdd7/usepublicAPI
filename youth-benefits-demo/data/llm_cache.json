@@ -162371,5 +162371,47 @@
     "amount": "문화체험 기회 제공",
     "show": true,
     "special": false
+  },
+  "g24-626000000681": {
+    "category": "금융",
+    "tags": [
+      "자영업·창업"
+    ],
+    "support_type": "바우처",
+    "summary": "소상공인 에너지바우처 지급",
+    "target": "부산 연매출 3억 이하 소상공인",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "g24-626000000682": {
+    "category": "금융",
+    "tags": [],
+    "support_type": "감면",
+    "summary": "승용차요일제 가입 자동차세 10% 감면",
+    "target": "부산 등록 10인승 이하 비영업용 승용차",
+    "amount": "자동차세 10% 감면",
+    "show": true,
+    "special": false
+  },
+  "g24-626000000683": {
+    "category": "금융",
+    "tags": [],
+    "support_type": "감면",
+    "summary": "승용차요일제 가입 공영주차장 요금 50% 할인",
+    "target": "부산 등록 10인승 이하 비영업용 승용차",
+    "amount": "주차요금 50% 할인",
+    "show": true,
+    "special": false
+  },
+  "g24-626000000684": {
+    "category": "금융",
+    "tags": [],
+    "support_type": "감면",
+    "summary": "승용차요일제 가입 주거지주차요금 20% 감면",
+    "target": "부산 등록 10인승 이하 비영업용 승용차",
+    "amount": "주거지주차요금 20% 감면",
+    "show": true,
+    "special": false
   }
 }
