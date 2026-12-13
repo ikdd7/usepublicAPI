@@ -162413,5 +162413,17 @@
     "amount": "주거지주차요금 20% 감면",
     "show": true,
     "special": false
+  },
+  "g24-641000000882": {
+    "category": "복지",
+    "tags": [
+      "장애인"
+    ],
+    "support_type": "서비스",
+    "summary": "장애인에게 자립주택 운영 지원 서비스",
+    "target": "자립 희망 장애인",
+    "amount": "",
+    "show": true,
+    "special": true
   }
 }
