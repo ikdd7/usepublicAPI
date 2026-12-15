@@ -162425,5 +162425,30 @@
     "amount": "",
     "show": true,
     "special": true
+  },
+  "bj-WLF00006823": {
+    "category": "문화",
+    "tags": [
+      "청년"
+    ],
+    "support_type": "서비스",
+    "summary": "청년 문화·예술·체육 체험권 지원",
+    "target": "청년",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00006824": {
+    "category": "일자리",
+    "tags": [
+      "청년",
+      "구직중"
+    ],
+    "support_type": "현금",
+    "summary": "청년 면접수당 지원",
+    "target": "미취업·미창업 청년",
+    "amount": "",
+    "show": true,
+    "special": false
   }
 }
