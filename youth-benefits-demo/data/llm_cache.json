@@ -162450,5 +162450,17 @@
     "amount": "",
     "show": true,
     "special": false
+  },
+  "bj-WLF00006826": {
+    "category": "복지",
+    "tags": [
+      "아동복지시설 종사자"
+    ],
+    "support_type": "현금",
+    "summary": "아동복지시설 종사자 장기근속 장려금 지원",
+    "target": "아동복지시설 종사자",
+    "amount": "",
+    "show": true,
+    "special": true
   }
 }
