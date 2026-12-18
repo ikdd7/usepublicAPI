@@ -162462,5 +162462,17 @@
     "amount": "",
     "show": true,
     "special": true
+  },
+  "g24-353000000199": {
+    "category": "건강",
+    "tags": [
+      "임신·출산"
+    ],
+    "support_type": "현금",
+    "summary": "난임부부 시술 개인약제비 지원",
+    "target": "난임부부 시술비 지원사업 대상자 중 지원 잔액 남은 자",
+    "amount": "",
+    "show": true,
+    "special": false
   }
 }
