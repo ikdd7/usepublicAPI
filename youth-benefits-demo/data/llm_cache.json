@@ -162474,5 +162474,1376 @@
     "amount": "",
     "show": true,
     "special": false
+  },
+  "bj-WLF00004995": {
+    "category": "복지",
+    "tags": [
+      "장애인"
+    ],
+    "support_type": "현금",
+    "summary": "장애인 월 10만원 이내 1:1 매칭 지원",
+    "target": "청년, 장애인",
+    "amount": "월 10만원 이내",
+    "show": true,
+    "special": true
+  },
+  "bj-WLF00002546": {
+    "category": "복지",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "100세 이상 노인 장수축하금 지급",
+    "target": "100세 이상 노인",
+    "amount": "",
+    "show": true,
+    "special": true
+  },
+  "bj-WLF00001229": {
+    "category": "복지",
+    "tags": [
+      "농어업인"
+    ],
+    "support_type": "바우처",
+    "summary": "여성농업인 행복바우처 지원",
+    "target": "여성농업인",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00000883": {
+    "category": "육아",
+    "tags": [
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "저소득 아동 입소료 및 현장학습비 지원",
+    "target": "법정 저소득층 아동",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00000884": {
+    "category": "일자리",
+    "tags": [
+      "청년"
+    ],
+    "support_type": "현금",
+    "summary": "청년 자산 형성 지원",
+    "target": "지역에서 성실히 일하는 청년",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00004240": {
+    "category": "육아",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "영유아 차액보육료 지원",
+    "target": "만 3~5세 누리과정 아동",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00002632": {
+    "category": "복지",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "참전유공자 명예수당 지급",
+    "target": "참전유공자",
+    "amount": "",
+    "show": true,
+    "special": true
+  },
+  "bj-WLF00000758": {
+    "category": "복지",
+    "tags": [
+      "저소득",
+      "1인가구"
+    ],
+    "support_type": "현물",
+    "summary": "저소득 재가노인 도시락 및 밑반찬 제공",
+    "target": "거동 불편 재가노인",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00002772": {
+    "category": "복지",
+    "tags": [
+      "장애인"
+    ],
+    "support_type": "현금",
+    "summary": "탈시설 장애인 자립정착금 지원",
+    "target": "탈시설 장애인",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00002773": {
+    "category": "복지",
+    "tags": [
+      "한부모"
+    ],
+    "support_type": "현금",
+    "summary": "저소득 한부모가족 가계지원비 지원",
+    "target": "저소득 한부모가족",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00006100": {
+    "category": "복지",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "위기 다문화가족 긴급지원",
+    "target": "위기 다문화가구",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00001015": {
+    "category": "복지",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "노인 사회활동 장려금 지원",
+    "target": "어르신",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00000676": {
+    "category": "복지",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "효행 장려금 지원",
+    "target": "효행 실천자",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00001010": {
+    "category": "복지",
+    "tags": [
+      "임신·출산",
+      "장애인"
+    ],
+    "support_type": "현금",
+    "summary": "장애인가정 출산지원금 지원",
+    "target": "장애인 출산가정",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00000880": {
+    "category": "복지",
+    "tags": [
+      "장애인",
+      "임신·출산",
+      "육아"
+    ],
+    "support_type": "서비스",
+    "summary": "여성장애인 가사도우미 지원",
+    "target": "여성장애인",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00005455": {
+    "category": "건강",
+    "tags": [
+      "청년"
+    ],
+    "support_type": "현금",
+    "summary": "난임부부 시술비 지원",
+    "target": "난임부부",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00000987": {
+    "category": "복지",
+    "tags": [
+      "장애인"
+    ],
+    "support_type": "현금",
+    "summary": "장애인 자립생활 초기정착금 지원",
+    "target": "시설 퇴소 장애인",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00000988": {
+    "category": "건강",
+    "tags": [
+      "장애인"
+    ],
+    "support_type": "현금",
+    "summary": "청각장애인 인공달팽이관 수술비 지원",
+    "target": "청각장애인",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00001932": {
+    "category": "복지",
+    "tags": [
+      "저소득"
+    ],
+    "support_type": "바우처",
+    "summary": "75세 이상 기초수급자 복지카드 지원",
+    "target": "75세 이상 기초수급자, 차상위",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00005527": {
+    "category": "일자리",
+    "tags": [
+      "청년"
+    ],
+    "support_type": "서비스",
+    "summary": "청년 취업 역량 제고 교육 및 인턴십",
+    "target": "청년",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00005529": {
+    "category": "일자리",
+    "tags": [
+      "청년"
+    ],
+    "support_type": "현물",
+    "summary": "인천 청년 면접복장 무료 대여 지원",
+    "target": "인천시 청년 구직자",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00005538": {
+    "category": "복지",
+    "tags": [
+      "영유아"
+    ],
+    "support_type": "현금",
+    "summary": "영유아기 양육 부담 경감 위한 천사지원금 지급",
+    "target": "영유아",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00006046": {
+    "category": "복지",
+    "tags": [
+      "임신·출산",
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "출산가정 산후조리비 지원",
+    "target": "인천시 출산가정",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00000006": {
+    "category": "복지",
+    "tags": [
+      "한부모"
+    ],
+    "support_type": "현금",
+    "summary": "저소득 한부모가족 자녀 교통비 지원",
+    "target": "저소득 한부모가족 자녀",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00002555": {
+    "category": "일자리",
+    "tags": [
+      "청년"
+    ],
+    "support_type": "현금",
+    "summary": "미취업 청년 구직활동 비용 지원",
+    "target": "부산시 미취업 청년",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00002713": {
+    "category": "주거",
+    "tags": [
+      "신혼"
+    ],
+    "support_type": "대출",
+    "summary": "신혼부부 주택 융자 및 대출이자 지원",
+    "target": "신혼부부",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00006486": {
+    "category": "교육",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "부산 다자녀 가정 교육비 지원",
+    "target": "부산시 다자녀 가정",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00006513": {
+    "category": "복지",
+    "tags": [
+      "청년"
+    ],
+    "support_type": "현금",
+    "summary": "부산 청년 중개보수 및 이사비 지원",
+    "target": "부산시 청년",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00000846": {
+    "category": "복지",
+    "tags": [
+      "장애인",
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "저소득 중증장애인 부가급여 지원",
+    "target": "서울시 저소득 중증장애인",
+    "amount": "",
+    "show": true,
+    "special": true
+  },
+  "bj-WLF00000847": {
+    "category": "일자리",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "소상공인 고용보험료 20% 지원",
+    "target": "영세 소상공인",
+    "amount": "최대 5년간 20%",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00003884": {
+    "category": "복지",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "참전유공자 명예수당 지원",
+    "target": "6.25 및 월남전 참전유공자",
+    "amount": "",
+    "show": true,
+    "special": true
+  },
+  "bj-WLF00006181": {
+    "category": "주거",
+    "tags": [
+      "임신·출산"
+    ],
+    "support_type": "현금",
+    "summary": "무주택 가구 출산 주거비 지원",
+    "target": "무주택 가구",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00005247": {
+    "category": "금융",
+    "tags": [
+      "청년"
+    ],
+    "support_type": "현금",
+    "summary": "청년 자산형성 지원",
+    "target": "서울시 근로청년",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00006492": {
+    "category": "복지",
+    "tags": [
+      "임신·출산"
+    ],
+    "support_type": "현금",
+    "summary": "산모·신생아 건강 회복 위한 산후조리경비 지원",
+    "target": "서울시 출산가정",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00003010": {
+    "category": "복지",
+    "tags": [
+      "한부모"
+    ],
+    "support_type": "현금",
+    "summary": "한부모가족 난방비 지원",
+    "target": "한부모가족",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00001847": {
+    "category": "복지",
+    "tags": [
+      "한부모"
+    ],
+    "support_type": "현금",
+    "summary": "보호아동 생활안정 및 자립 지원",
+    "target": "보호아동, 보호종료아동",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00001990": {
+    "category": "복지",
+    "tags": [
+      "임신·출산"
+    ],
+    "support_type": "현금",
+    "summary": "산모 신생아 건강관리 본인부담금 지원",
+    "target": "출산가정",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00004674": {
+    "category": "주거",
+    "tags": [
+      "저소득",
+      "한부모"
+    ],
+    "support_type": "현금",
+    "summary": "차상위계층 주택 개보수 지원",
+    "target": "강원도 차상위계층",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00001849": {
+    "category": "건강",
+    "tags": [
+      "임신·출산"
+    ],
+    "support_type": "서비스",
+    "summary": "임산부 모성보호 및 건강관리 지원",
+    "target": "임산부",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00004282": {
+    "category": "복지",
+    "tags": [
+      "한부모"
+    ],
+    "support_type": "현금",
+    "summary": "저소득 한부모가족 생활자립 지원",
+    "target": "저소득 한부모가족",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00005099": {
+    "category": "금융",
+    "tags": [
+      "청년"
+    ],
+    "support_type": "현금",
+    "summary": "청년 자산 형성 지원",
+    "target": "청년",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00005105": {
+    "category": "일자리",
+    "tags": [
+      "청년",
+      "저소득"
+    ],
+    "support_type": "서비스",
+    "summary": "저소득 청년 취업 초기 고용안정 지원",
+    "target": "저소득 청년",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00005107": {
+    "category": "복지",
+    "tags": [
+      "청년",
+      "구직중"
+    ],
+    "support_type": "현금",
+    "summary": "구직 청년 생활안정 및 사회진입 촉진",
+    "target": "구직 청년",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00006811": {
+    "category": "주거",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "전세사기 피해 임차인 주거비 지원",
+    "target": "전세사기 피해 임차인",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00000127": {
+    "category": "건강",
+    "tags": [
+      "장애인"
+    ],
+    "support_type": "서비스",
+    "summary": "장애인 보장구 수리 지원",
+    "target": "장애인",
+    "amount": "",
+    "show": true,
+    "special": true
+  },
+  "bj-WLF00004192": {
+    "category": "복지",
+    "tags": [
+      "임신·출산",
+      "육아"
+    ],
+    "support_type": "현금",
+    "summary": "영유아, 임신·출산 가정 양육비 지원",
+    "target": "영유아, 임신·출산 가정",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00003337": {
+    "category": "건강",
+    "tags": [
+      "장애인",
+      "저소득"
+    ],
+    "support_type": "서비스",
+    "summary": "저소득 장애인 의료재활 통한 생활안정 지원",
+    "target": "저소득 등록장애인",
+    "amount": "",
+    "show": true,
+    "special": true
+  },
+  "bj-WLF00005550": {
+    "category": "복지",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "근로·사업소득자 입원생활비 지원",
+    "target": "저소득 근로·사업소득자",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00006794": {
+    "category": "주거",
+    "tags": [
+      "청년"
+    ],
+    "support_type": "대출",
+    "summary": "청년 주택임차보증금 이자 지원",
+    "target": "충청남도 청년",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00005326": {
+    "category": "복지",
+    "tags": [
+      "임신·출산",
+      "육아"
+    ],
+    "support_type": "현금",
+    "summary": "다자녀맘 산후 건강관리 지원",
+    "target": "2자녀 이상 다자녀 가구 출산 산모",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00005327": {
+    "category": "건강",
+    "tags": [
+      "임신·출산"
+    ],
+    "support_type": "현금",
+    "summary": "난임부부 한방치료비 지원",
+    "target": "난임부부",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00005054": {
+    "category": "기타",
+    "tags": [
+      "저소득"
+    ],
+    "support_type": "서비스",
+    "summary": "수급자 수도 사용료 감면",
+    "target": "국민기초생활보장 수급자",
+    "amount": "",
+    "show": true,
+    "special": true
+  },
+  "bj-WLF00001901": {
+    "category": "교육",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "보호대상아동 대학입학준비금 지원",
+    "target": "대학 진학 보호대상아동",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00005566": {
+    "category": "건강",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "아동 건강체험활동비 지원",
+    "target": "아동",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00006076": {
+    "category": "주거",
+    "tags": [
+      "청년"
+    ],
+    "support_type": "현금",
+    "summary": "청년 월세 지원",
+    "target": "제주 청년(35~39세)",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00006077": {
+    "category": "주거",
+    "tags": [
+      "신혼",
+      "육아"
+    ],
+    "support_type": "대출",
+    "summary": "신혼부부·자녀출산가구 주택구입자금 이자 지원",
+    "target": "신혼부부, 자녀출산 가구",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00005474": {
+    "category": "주거",
+    "tags": [
+      "청년"
+    ],
+    "support_type": "현금",
+    "summary": "청년 이사비 지원",
+    "target": "청년 가구",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00005482": {
+    "category": "건강",
+    "tags": [
+      "아동",
+      "청소년",
+      "저소득",
+      "한부모"
+    ],
+    "support_type": "현금",
+    "summary": "저소득층 자녀 안경구입비 지원",
+    "target": "저소득층 자녀",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00001235": {
+    "category": "교육",
+    "tags": [
+      "청소년"
+    ],
+    "support_type": "현금",
+    "summary": "대안교육기관 이용 청소년 급식비 지원",
+    "target": "대안교육기관 이용 청소년",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00001361": {
+    "category": "복지",
+    "tags": [
+      "임신·출산",
+      "육아"
+    ],
+    "support_type": "현금",
+    "summary": "출산가정 산후조리비 지원",
+    "target": "출산가정",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00000688": {
+    "category": "복지",
+    "tags": [
+      "아동",
+      "저소득",
+      "한부모"
+    ],
+    "support_type": "현물",
+    "summary": "결식아동에게 급식 지원",
+    "target": "18세 미만 결식 우려 아동",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00003846": {
+    "category": "교육",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "영유아 차액보육료 지원",
+    "target": "누리과정 이용 영유아",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00004070": {
+    "category": "복지",
+    "tags": [
+      "장애인",
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "중증장애인 가구 생활안정 지원",
+    "target": "중증장애인 가구",
+    "amount": "",
+    "show": true,
+    "special": true
+  },
+  "bj-WLF00004207": {
+    "category": "일자리",
+    "tags": [
+      "청년"
+    ],
+    "support_type": "현금",
+    "summary": "청년노동자 자산형성 지원",
+    "target": "경기도 거주 청년노동자",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00003472": {
+    "category": "건강",
+    "tags": [
+      "장애인"
+    ],
+    "support_type": "현금",
+    "summary": "청각장애인 인공달팽이관 수술비 지원",
+    "target": "청각장애인",
+    "amount": "",
+    "show": true,
+    "special": true
+  },
+  "bj-WLF00005924": {
+    "category": "주거",
+    "tags": [
+      "노년",
+      "저소득"
+    ],
+    "support_type": "서비스",
+    "summary": "어르신 안전 주택개조 지원",
+    "target": "고령자",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00005926": {
+    "category": "주거",
+    "tags": [
+      "저소득"
+    ],
+    "support_type": "서비스",
+    "summary": "저소득층 주거환경 개선 지원",
+    "target": "저소득층",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00006696": {
+    "category": "건강",
+    "tags": [
+      "장애인",
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "저소득장애인 입원비 지원",
+    "target": "중위소득 80% 이하 장애인",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00001702": {
+    "category": "복지",
+    "tags": [
+      "노년",
+      "저소득",
+      "한부모"
+    ],
+    "support_type": "현금",
+    "summary": "노인가장세대 경제적 지원",
+    "target": "노인가장세대",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00000145": {
+    "category": "복지",
+    "tags": [
+      "장애인"
+    ],
+    "support_type": "현물",
+    "summary": "장애인 보조기기 및 편의설비 지원",
+    "target": "거동불편 장애인",
+    "amount": "",
+    "show": true,
+    "special": true
+  },
+  "bj-WLF00003249": {
+    "category": "복지",
+    "tags": [
+      "장애인",
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "중증장애인 연금 지급",
+    "target": "중증장애인",
+    "amount": "",
+    "show": true,
+    "special": true
+  },
+  "bj-WLF00003201": {
+    "category": "주거",
+    "tags": [
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "저소득층 주거급여 지원",
+    "target": "저소득층",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00000072": {
+    "category": "환경·생활",
+    "tags": [
+      "저소득",
+      "한부모"
+    ],
+    "support_type": "바우처",
+    "summary": "에너지 취약계층 에너지바우처 지원",
+    "target": "에너지 취약계층",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00003250": {
+    "category": "육아",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "영유아 보육료 지원",
+    "target": "어린이집 이용 영유아",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00001164": {
+    "category": "복지",
+    "tags": [
+      "노년",
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "노인 기초연금 지급",
+    "target": "노인",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00001089": {
+    "category": "교육",
+    "tags": [
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "저소득층 교육급여 지원",
+    "target": "저소득층 아동·청소년",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00001148": {
+    "category": "금융",
+    "tags": [
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "저소득 가구 근로·자녀장려금 지급",
+    "target": "저소득 자영업자·근로자 가구",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00001132": {
+    "category": "복지",
+    "tags": [
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "저소득층 생계급여 지원",
+    "target": "저소득층",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00003258": {
+    "category": "복지",
+    "tags": [
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "취약계층 아동 자산형성 지원",
+    "target": "취약계층 아동·청소년",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00001175": {
+    "category": "복지",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "자립준비청년 자립수당 지급",
+    "target": "자립준비청년(보호종료아동)",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00003260": {
+    "category": "복지",
+    "tags": [
+      "장애인"
+    ],
+    "support_type": "서비스",
+    "summary": "장애인 활동보조 서비스 지원",
+    "target": "일상생활·사회생활 어려운 장애인",
+    "amount": "",
+    "show": true,
+    "special": true
+  },
+  "bj-WLF00000055": {
+    "category": "문화",
+    "tags": [
+      "저소득",
+      "한부모",
+      "장애인"
+    ],
+    "support_type": "바우처",
+    "summary": "기초·차상위 대상 문화예술·여행·체육 활동 지원",
+    "target": "기초생활수급자 및 차상위계층",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00001138": {
+    "category": "일자리",
+    "tags": [
+      "저소득"
+    ],
+    "support_type": "서비스",
+    "summary": "기초·차상위 자립능력 배양 및 근로기회 제공",
+    "target": "국민기초생활보장법 수급자 및 차상위계층",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00000074": {
+    "category": "복지",
+    "tags": [
+      "저소득",
+      "한부모"
+    ],
+    "support_type": "현금",
+    "summary": "기초·차상위 대상 정부양곡 할인 지원",
+    "target": "기초수급가구 및 차상위계층",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00003245": {
+    "category": "일자리",
+    "tags": [
+      "저소득"
+    ],
+    "support_type": "서비스",
+    "summary": "취약계층 취업지원 및 생계지원",
+    "target": "저소득 구직자, 청년, 경력단절여성 등",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00003267": {
+    "category": "복지",
+    "tags": [
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "수급자 사망 시 장례비용 지원",
+    "target": "수급자",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00003191": {
+    "category": "복지",
+    "tags": [
+      "저소득"
+    ],
+    "support_type": "서비스",
+    "summary": "취약노인 돌봄서비스 제공",
+    "target": "일상생활 영위 어려운 취약노인",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00003265": {
+    "category": "복지",
+    "tags": [
+      "장애인",
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "경증장애인 추가비용 보전 지원",
+    "target": "장애인연금 비수급 경증장애인",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00001063": {
+    "category": "주거",
+    "tags": [],
+    "support_type": "대출",
+    "summary": "사회초년생 월세 부담 완화 월세자금 대출",
+    "target": "월세 부담 큰 사회초년생 등",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00003222": {
+    "category": "주거",
+    "tags": [
+      "장애인",
+      "저소득",
+      "한부모"
+    ],
+    "support_type": "대출",
+    "summary": "무주택세대주 전세자금 융자 지원",
+    "target": "무주택세대주",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00003247": {
+    "category": "건강",
+    "tags": [
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "과도한 의료비 발생 가구 의료비 지원",
+    "target": "가구 부담능력 넘는 의료비 발생 가구",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00001119": {
+    "category": "건강",
+    "tags": [
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "차상위계층 요양급여 본인부담금 경감 지원",
+    "target": "차상위계층",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00001088": {
+    "category": "건강",
+    "tags": [
+      "임신",
+      "출산"
+    ],
+    "support_type": "현금",
+    "summary": "고위험 임산부 진료비 지원",
+    "target": "고위험 임산부",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00004639": {
+    "category": "복지",
+    "tags": [
+      "장애인",
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "기초·차상위·장애인 등 전기요금 감면",
+    "target": "기초수급자, 차상위계층, 장애인 등",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00000026": {
+    "category": "일자리",
+    "tags": [
+      "장애인",
+      "저소득"
+    ],
+    "support_type": "대출",
+    "summary": "저소득 장애인 창업·이동 자금 대여",
+    "target": "저소득 장애인",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00000056": {
+    "category": "건강",
+    "tags": [
+      "저소득",
+      "임신",
+      "출산"
+    ],
+    "support_type": "현금",
+    "summary": "의료급여 수급권자 의료비 지원",
+    "target": "의료급여 수급권자",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00000917": {
+    "category": "복지",
+    "tags": [
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "위기상황 처한 가구 긴급 주거지원",
+    "target": "생계곤란 등 위기상황 가구",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00000025": {
+    "category": "일자리",
+    "tags": [
+      "장애인"
+    ],
+    "support_type": "서비스",
+    "summary": "18세 이상 미취업 장애인 공공형 일자리 제공",
+    "target": "18세 이상 미취업 장애인",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00004711": {
+    "category": "문화",
+    "tags": [
+      "신혼"
+    ],
+    "support_type": "바우처",
+    "summary": "신혼부부 결혼 축하 숙박권 지원",
+    "target": "신혼부부",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00002515": {
+    "category": "복지",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "국가보훈대상자 위문금 지급",
+    "target": "국가보훈대상자",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00003925": {
+    "category": "복지",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "어르신 공경 봉양수당 지급",
+    "target": "경로효친 및 효행사상 확산",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00000280": {
+    "category": "복지",
+    "tags": [],
+    "support_type": "현물",
+    "summary": "생계곤란가정 긴급 생활용품 지원",
+    "target": "생계곤란가정",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00002273": {
+    "category": "복지",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "4세대 이상 가정 효도수당 지급",
+    "target": "4세대 이상 동거 가정",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00005823": {
+    "category": "육아",
+    "tags": [
+      "임신·출산"
+    ],
+    "support_type": "서비스",
+    "summary": "산모 신생아 건강관리 서비스 이용료 지원",
+    "target": "산모 및 신생아",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00005842": {
+    "category": "육아",
+    "tags": [
+      "임신·출산"
+    ],
+    "support_type": "현금",
+    "summary": "출산모 산후조리비 지원",
+    "target": "고창군 거주 출산모",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00001654": {
+    "category": "건강",
+    "tags": [
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "저소득층 국민건강보험료 지원",
+    "target": "저소득층",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00001912": {
+    "category": "복지",
+    "tags": [
+      "제대군인"
+    ],
+    "support_type": "현금",
+    "summary": "국가유공자 보훈명예수당 지급",
+    "target": "국가유공자",
+    "amount": "",
+    "show": true,
+    "special": true
+  },
+  "bj-WLF00003096": {
+    "category": "환경·생활",
+    "tags": [
+      "농어업인"
+    ],
+    "support_type": "서비스",
+    "summary": "농촌빈집정비 지원",
+    "target": "농촌 빈집 소유자",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00005947": {
+    "category": "육아",
+    "tags": [
+      "임신·출산"
+    ],
+    "support_type": "현금",
+    "summary": "구미시 산후조리비 지원",
+    "target": "구미시 거주 출산모",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00004747": {
+    "category": "복지",
+    "tags": [
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "복지사각지대 의료비 지원",
+    "target": "복지사각지대 위기가정",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00006631": {
+    "category": "교육",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "초등학교 입학준비금 지원",
+    "target": "안산시 초등학생",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00004870": {
+    "category": "주거",
+    "tags": [
+      "신혼"
+    ],
+    "support_type": "대출",
+    "summary": "신혼부부 전월세자금 대출이자 지원",
+    "target": "신혼부부",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00003358": {
+    "category": "주거",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "전세보증금 반환보증 보증료 지원",
+    "target": "전세계약 임차인",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00004708": {
+    "category": "복지",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "부산형 긴급복지지원사업 급여 지원",
+    "target": "생계곤란 위기가구",
+    "amount": "",
+    "show": true,
+    "special": false
+  },
+  "bj-WLF00001739": {
+    "category": "복지",
+    "tags": [
+      "자영업·창업",
+      "1인가구"
+    ],
+    "support_type": "현금",
+    "summary": "1인 소상공인 고용보험료 지원",
+    "target": "근로자 없는 1인 소상공인",
+    "amount": "",
+    "show": true,
+    "special": false
   }
 }
