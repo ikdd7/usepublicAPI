@@ -163845,5 +163845,15 @@
     "amount": "",
     "show": true,
     "special": false
+  },
+  "g24-929000000219": {
+    "category": "교육",
+    "tags": [],
+    "support_type": "현금",
+    "summary": "초·중·고 1학년 신입생 입학준비금 지원",
+    "target": "제주도 내 초·중·고 1학년 신입생",
+    "amount": "",
+    "show": true,
+    "special": false
   }
 }
