@@ -164085,5 +164085,17 @@
     "amount": "",
     "show": true,
     "special": false
+  },
+  "g24-628000000743": {
+    "category": "복지",
+    "tags": [
+      "저소득"
+    ],
+    "support_type": "현금",
+    "summary": "전세사기 피해자 긴급생계비 지원",
+    "target": "전세사기 피해자 결정자",
+    "amount": "",
+    "show": true,
+    "special": true
   }
 }
